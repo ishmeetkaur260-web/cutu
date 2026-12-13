@@ -24,6 +24,60 @@ body.dark{--paper:#292831;--ink:#f4e9e7;--muted:#c2adb1;--green:#ad758a;--line:#
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 
   </style>
+  <style id="monochrome-theme">
+    :root{--paper:#fff;--ink:#111;--muted:#666;--green:#111;--line:#e5e5e5;--card:#fafafa;--accent:#888}
+    body{background:#fff;background-image:none;color:#111}
+    .topbar{background:#fff;box-shadow:none;border-bottom:1px solid #e5e5e5;border-radius:0}
+    .brand-mark{background:#111;color:#fff}
+    .topbar nav a,footer a{color:#555}
+    .theme-toggle{background:#fff;color:#111;border:1px solid #ccc}
+    .theme-toggle:hover{background:#f5f5f5}
+    h1,h2,.section-head h2,.contact h2{color:#111}
+    h1 em{color:#555}
+    .eyebrow,.status-dot{color:#666}.status-dot{background:#111;box-shadow:none}
+    .intro,.section-head>p,.contact-copy>p:last-child,.feature-card>p:last-of-type{color:#555}
+    .hero-aside{color:#444}.hero-aside strong{color:#111}.sparkle,.section-whisper span{color:#444}
+    .primary{background:#111;color:#fff;box-shadow:0 3px 0 #777}
+    .primary:hover{background:#333;box-shadow:0 5px 0 #777}
+    .art-card{background:#f3f3f3;border:1px solid #ddd;box-shadow:none}
+    .sun{background:#fff;border:1px solid #aaa;box-shadow:none}
+    .hill-back{background:#d8d8d8}.hill-front{background:#aaa}
+    .art-card:after{color:#fff;text-shadow:0 2px #111}
+    .cloud{color:#fff;text-shadow:0 2px 0 #bbb}.flower{color:#fff;text-shadow:0 1px #555}
+    .art-label{color:#fff;text-shadow:0 1px 4px #333}.side-note{color:#555}
+    .feature-card,.feature-card:nth-child(1),.feature-card:nth-child(2),.feature-card:nth-child(3){background:#fff;border:1px solid #e3e3e3;border-radius:8px;box-shadow:none;transform:none}
+    .feature-card:hover{transform:translateY(-3px);box-shadow:0 8px 20px #0000000c}
+    .feature-card:after{color:#bbb}.card-icon{background:#f1f1f1;color:#222}
+    .doodle-star,.doodle-heart{background:#f1f1f1;color:#222}
+    .card-index,.feature-card h3{color:#222}
+    .pip-note,.contact-pip{background:#f5f5f5;color:#333;border:1px solid #e5e5e5}
+    .pip-mini{color:#222}
+    .contact{background:#f5f5f5;border-radius:0}
+    .contact:before,.contact:after{color:#bbb}
+    .note-form label{color:#333}
+    .note-form input,.note-form textarea{background:#fff;color:#111;border:1px solid #ccc;border-radius:6px}
+    .note-form input:focus,.note-form textarea:focus{outline:2px solid #555}
+    .form-status{color:#222}
+    .pip-speech{background:#fff;border:1px solid #ccc;color:#111;filter:none}
+    .pip-speech:after{background:#fff;border-color:#ccc}
+    .speech-kicker,.pip-guide{color:#555}.pip-question{color:#111}
+    .pip-guide span{color:#222}
+    .mood-buttons button{background:#fff;color:#222;border:1px solid #ccc}
+    .mood-buttons button:hover,.mood-buttons button:focus-visible{background:#eee;outline:1px solid #222}
+    .bunny-ear,.bunny-face{background:#fff;border-color:#111}.bunny-ear:after{background:#e5e5e5}
+    .bunny-face{box-shadow:inset 0 -5px #eee}.eye{background:#111}.blush{background:#ccc}.bunny-nose{background:#555}.smile{border-color:#111}.avatar-spark{color:#222}
+    body.dark{--paper:#111;--ink:#fff;--muted:#bbb;--green:#fff;--line:#333;--card:#181818;background:#111;background-image:none;color:#fff}
+    body.dark .topbar,body.dark .feature-card,body.dark .pip-speech{background:#111;border-color:#444}
+    body.dark .brand,body.dark h1,body.dark h2,body.dark h3,body.dark .pip-question{color:#fff}
+    body.dark .contact{background:#181818}
+    body.dark .intro,body.dark .contact-copy>p:last-child,body.dark .feature-card>p:last-of-type,body.dark .pip-guide{color:#ccc}
+    body.dark .theme-toggle,body.dark .note-form input,body.dark .note-form textarea{background:#1b1b1b;color:#fff;border-color:#555}
+    body.dark .pip-note,body.dark .contact-pip{background:#202020;color:#eee;border-color:#444}
+    body.dark .pip-speech:after{background:#111;border-color:#444}
+    body.dark .mood-buttons button{background:#222;color:#fff;border-color:#555}
+    body.dark .bunny-ear,body.dark .bunny-face{background:#f5f5f5}
+    @media(prefers-reduced-motion:reduce){.feature-card:hover{transform:none}}
+  </style>
 </head>
 <body>
   <header class="topbar">
@@ -60,80 +114,4 @@ body.dark{--paper:#292831;--ink:#f4e9e7;--muted:#c2adb1;--green:#ad758a;--line:#
       <div class="contact-copy"><p class="eyebrow">A LITTLE HELLO FROM YOU</p><h2>How are you<br>doing today?</h2><p>Anything goes: a small win, a big feeling, or what you had for breakfast. This note stays right here in the demo.</p><div class="contact-pip"><span class="pip-mini big">ʕᵔᴥᵔʔ</span><span>Pip’s listening. Take all the space you need. <b>♡</b></span></div></div>
       <form id="noteForm" class="note-form">
         <label for="name">What should Pip call you?</label><input id="name" name="name" placeholder="A name or nickname" required minlength="2">
-        <label for="email">Your email (just for this demo)</label><input id="email" name="email" type="email" placeholder="you@example.com" required>
-        <label for="message">What’s on your mind?</label><textarea id="message" name="message" rows="3" placeholder="Today I’m feeling…" required minlength="4"></textarea>
-        <button class="button primary submit" type="submit">Send Pip a note <span aria-hidden="true">♡</span></button>
-        <p id="formStatus" class="form-status" aria-live="polite"></p>
-      </form>
-    </section>
-  </main>
-  <footer><a class="brand" href="#top"><span class="brand-mark">✿</span> Pip’s little corner</a><span>Made with a little extra care &nbsp;·&nbsp; <span id="year"></span></span><a href="#top">Float back up ↑</a></footer>
-  <aside class="pip-pal" aria-label="Pip the bunny, your page guide">
-    <div class="pip-speech" id="pipSpeech" aria-live="polite">
-      <span class="speech-kicker">PIP’S LITTLE CHECK-IN</span>
-      <p class="pip-question">Hi, friend! How are you doing?</p>
-      <div class="mood-buttons" aria-label="Choose how you feel">
-        <button type="button" data-mood="good">😊 Pretty good</button>
-        <button type="button" data-mood="meh">😶 A bit meh</button>
-        <button type="button" data-mood="hug">🫂 Need a hug</button>
-      </div>
-      <p class="pip-guide" id="pipGuide">I’ll be your tiny tour guide. Scroll with me! <span>♡</span></p>
-    </div>
-    <div class="pip-avatar" aria-hidden="true"><span class="bunny-ear left"></span><span class="bunny-ear right"></span><span class="bunny-face"><i class="eye left-eye"></i><i class="eye right-eye"></i><i class="blush left-blush"></i><i class="blush right-blush"></i><i class="bunny-nose"></i><i class="smile"></i></span><span class="avatar-spark">✦</span></div>
-  </aside>
-  <script>
-// Pip's Little Corner: small interactions for the sample site.
-document.getElementById('year').textContent = new Date().getFullYear();
-
-const themeToggle = document.getElementById('themeToggle');
-themeToggle.addEventListener('click', () => {
-  const dark = document.body.classList.toggle('dark');
-  themeToggle.setAttribute('aria-pressed', String(dark));
-  themeToggle.querySelector('span').textContent = dark ? 'Day mode' : 'Night mode';
-  themeToggle.firstChild.textContent = dark ? '☀ ' : '☾ ';
-});
-
-const guide = document.getElementById('pipGuide');
-const sectionNotes = new Map([
-  ['top', 'Welcome to my cozy corner. Start here and take a big, soft breath!'],
-  ['features', 'This is our tiny tour. Each card has one small thing you can try.'],
-  ['contact', 'Here’s the note spot! Write whatever you like; this demo keeps it on this page.']
-]);
-
-if ('IntersectionObserver' in window) {
-  const observer = new IntersectionObserver((entries) => {
-    const visible = entries
-      .filter((entry) => entry.isIntersecting)
-      .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
-    if (visible) {
-      guide.innerHTML = `${sectionNotes.get(visible.target.id)} <span>♡</span>`;
-    }
-  }, { threshold: [0.2, 0.5] });
-  document.querySelectorAll('#top, #features, #contact')
-    .forEach((section) => observer.observe(section));
-}
-
-document.querySelectorAll('[data-mood]').forEach((button) => {
-  button.addEventListener('click', () => {
-    const replies = {
-      good: 'Yay, I’m glad! I hope that good feeling sticks around. Want to tell me a tiny win?',
-      meh: 'That’s okay too. You don’t have to turn the day around. Let’s just take one breath together. ♡',
-      hug: 'Oh, friend. Sending you the coziest bunny hug. You don’t have to explain a thing. 🫂'
-    };
-    guide.textContent = replies[button.dataset.mood];
-  });
-});
-
-document.getElementById('noteForm').addEventListener('submit', (event) => {
-  event.preventDefault();
-  const name = document.getElementById('name').value.trim();
-  document.getElementById('formStatus').textContent =
-    `Pip’s ears perked right up, ${name}! Thanks for sharing a little with me. ♡`;
-  guide.textContent = `Thank you for sharing, ${name}. I’m glad you stopped by. ♡`;
-  event.currentTarget.reset();
-});
-
-  </script>
-</body>
-</html>
-
+        <label for="email">Your email (just for this demo)</label><input id="email" name="email" type="emai
