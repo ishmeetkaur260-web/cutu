@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f2ec">
+  <title>Fieldnotes — Sample Test Site</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Fieldnotes home"><span class="brand-mark">f.</span> fieldnotes</a>
+    <nav aria-label="Main navigation"><a href="#features">Features</a><a href="#contact">Contact</a></nav>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch color theme">◐ <span>Theme</span></button>
+  </header>
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> A little space to think</p>
+        <h1>Make room for<br><em>good ideas.</em></h1>
+        <p class="intro">A sample site for trying things out. Explore the page, test the controls, and send a note.</p>
+        <a class="button primary" href="#contact">Say hello <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="art-card" aria-label="Abstract illustration of a sun over a landscape">
+        <div class="sun"></div><div class="hill hill-back"></div><div class="hill hill-front"></div>
+        <span class="art-label">FIG. 01 &nbsp; / &nbsp; THE OPEN FIELD</span>
+      </div>
+      <div class="side-note">INDEPENDENTLY<br>CURIOUS &nbsp;·&nbsp; EST. TODAY</div>
+    </section>
+    <section class="features" id="features">
+      <div class="section-head"><div><p class="eyebrow">A FEW THINGS TO TRY</p><h2>Simple by nature.</h2></div><p>Small details, made to invite a click.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card"><span class="card-icon">✳</span><p class="card-index">01 / NOTICE</p><h3>Find a fresh angle</h3><p>Good ideas often start with a better question. Take a moment and look again.</p></article>
+        <article class="feature-card"><span class="card-icon">↗</span><p class="card-index">02 / EXPLORE</p><h3>Follow your curiosity</h3><p>Wander through the page. Every link and control is here for you to test.</p></article>
+        <article class="feature-card"><span class="card-icon">✎</span><p class="card-index">03 / CONNECT</p><h3>Leave a little note</h3><p>Try the form below. It gives instant feedback without sending your data anywhere.</p></article>
+      </div>
+    </section>
+    <section class="contact" id="contact">
+      <div class="contact-copy"><p class="eyebrow">YOUR TURN</p><h2>What’s on<br>your mind?</h2><p>This demo form runs locally in your browser. Fill it in to test the flow.</p></div>
+      <form id="noteForm" class="note-form">
+        <label for="name">Your name</label><input id="name" name="name" placeholder="e.g. Alex" required minlength="2">
+        <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" required>
+        <label for="message">A short note</label><textarea id="message" name="message" rows="3" placeholder="I’ve been thinking about…" required minlength="4"></textarea>
+        <button class="button primary submit" type="submit">Send your note <span aria-hidden="true">→</span></button>
+        <p id="formStatus" class="form-status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer><a class="brand" href="#top"><span class="brand-mark">f.</span> fieldnotes</a><span>A sample site for testing &nbsp;·&nbsp; <span id="year"></span></span><a href="#top">Back to top ↑</a></footer>
+  <script src="app.js"></script>
+</body>
+</html>
